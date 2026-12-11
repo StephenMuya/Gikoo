@@ -1,0 +1,8 @@
+{
+  "name": "Gikoo",
+  "description": "Bringing Nairobi's Gikomba market online — stall-inspected, cleaned, and delivered curated footwear with real-time live selling and transparent fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
